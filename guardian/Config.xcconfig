@@ -1,0 +1,17 @@
+// Shared build and runtime defaults. Override signing values for production.
+APP_BUNDLE_ID = com.example.guardian
+DAEMON_BUNDLE_ID = com.example.guardian.daemon
+DAEMON_MACH_SERVICE = com.example.guardian.daemon
+DEVELOPMENT_TEAM =
+CODE_SIGN_STYLE = Automatic
+APP_SIGN_IDENTITY = Developer ID Application
+INSTALLER_SIGN_IDENTITY = Developer ID Installer
+NOTARY_PROFILE = AC_PASSWORD
+DEFAULT_SERVER_URL = http://127.0.0.1:5000
+DEFAULT_SERVER_SPKI =
+DEFAULT_AGENT_ID = dev-mac
+DEFAULT_AGENT_TOKEN = dev-token-do-not-use-in-prod
+DEFAULT_WATCH_PATH = /Users/Shared/guardian-test
+DEFAULT_SCAN_INTERVAL = 300
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 1

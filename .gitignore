@@ -56,3 +56,8 @@ docs-internal-data/
 
 # For intermediate data (like scraping for Elasticsearch indexing)
 tmp/
+
+# Guardian build artifacts
+/guardian/build/
+/guardian/__pycache__/
+/guardian/tests/__pycache__/
