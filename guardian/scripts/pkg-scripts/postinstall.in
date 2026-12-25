@@ -1,0 +1,7 @@
+#!/bin/bash
+set -euo pipefail
+plist="/Library/LaunchDaemons/@SERVICE@.plist"
+if [[ -f "$plist" ]]; then
+  launchctl bootout system/@SERVICE@ 2>/dev/null || true
+  launchctl bootstrap system "$plist"
+fi
